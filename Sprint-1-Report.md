@@ -68,4 +68,4 @@ We've learned that the team thrives on communication and a schedule. As mentione
 
 ## Conclusion
 
-Brief overview of the status of the group and project overall
+Even with our struggles through the first sprint, our group was still able to produce a functioning product, albeit not in the exact form as predicted. Going forward, we all recognize what steps need to be taken to ensure our success: good use of zenhub, frequent meetings, and a willingness to ask for help. 
