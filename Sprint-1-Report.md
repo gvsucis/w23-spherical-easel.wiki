@@ -9,7 +9,7 @@ Each team member should: Describe the features/components you planned to complet
 [WRITE YOUR ANSWER HERE]
 
 ### Lucas
-[WRITE YOUR ANSWER HERE]
+For my section of our sprint, in which we were to create a favorites bar for the web app, I worked on designing the card template for each section of the favorites bar. These cards consisted of a title, some button and a list element.
 
 ### Steven
 [WRITE YOUR ANSWER HERE]
@@ -24,7 +24,7 @@ Each team member should: Reflect on the team's progress to date. Where are thing
 [WRITE YOUR ANSWER HERE]
 
 ### Lucas
-[WRITE YOUR ANSWER HERE]
+I was able to complete the template as requested and am quite pleased with the final result. Throughout the Sprint, our group really floundered to find management and we felt like we weren't being very successful. Once the time was almost up with the sprint, everything felt like a mad dash to finish our work. Going forward, we found that a more solid and routine meeting structure and schedule is a lot more helpful for all of us.
 
 ### Steven
 [WRITE YOUR ANSWER HERE]
@@ -39,7 +39,7 @@ Each team member should: Comment on any significant problems with technical prog
 [WRITE YOUR ANSWER HERE]
 
 ### Lucas
-[WRITE YOUR ANSWER HERE]
+I have come to the understanding that we all don't work at the same rate, and that's fine. We also struggled to make a plan for what needed to be accomplished and I found that really stifled our progress. 
 
 ### Steven
 [WRITE YOUR ANSWER HERE]
@@ -54,7 +54,7 @@ Each team member should: describe any changes to the backlog for the next sprint
 [WRITE YOUR ANSWER HERE]
 
 ### Lucas
-[WRITE YOUR ANSWER HERE]
+As for the next Sprint, we do plan to use Zenhub far more effectively. It is very powerful but I feel as our lack of use of it only exacerbated our struggles.
 
 ### Steven
 [WRITE YOUR ANSWER HERE]
