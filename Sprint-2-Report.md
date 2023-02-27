@@ -54,3 +54,5 @@ As you have seen, we have managed to stay on track with our goals for this sprin
 
 ## Conclusion
 We have made great progress on the dynamic favorites menu implementation. However, we are finding the project requirements are growing in scope as we work to integrate further with the existing code base; something faced all too often when working with a preexisting product. Overall though, we as a group seem to have hit our stride. We are starting to understand our capabilities and are working around our strengths quite well. 
+
+Google Slides Link: https://docs.google.com/presentation/d/1RTu_waTKwo0TLNNPwLobLB46Qni-dgef1_fHjrX92wM/edit?usp=sharing
