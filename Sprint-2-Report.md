@@ -55,12 +55,14 @@ __Steven:__ I believe we got most of the critical stuff done, but need to look a
 
 
 ## Update of Burndown Chart
-### Description
-Update your burn-down chart according to the progress made and new effort estimates that you can make after the most recent experiences.
+<img width="1073" alt="Screen Shot 2023-02-27 at 11 40 42 AM" src="https://user-images.githubusercontent.com/43017805/221624955-b8b5a119-aa45-4c5e-ac46-95d5037287bc.png">
+
+As you can see, our progress during this sprint is drastically different when compared to the progress of the previous sprint. This is due to both more precise direction, and a better understanding of how to use ZenHub's tools. As mentioned earlier, the actual number of story points assigned to the sprint was 34 but ZenHub includes story points for issues not in the sprint. 
+
+In regard to the issues planned for Sprint 3, we have not had that meeting yet. Our issues meetings are usually on Tuesdays where we all sit down and plan out our goals for the next sprint/week. Our ZenHub should be updated by Wednesday with an accurate representation of what we are planning to accomplish in the next sprint.
 
 ## Teamwork Reflections
-### Description
-Team reflections specifically detailing what is working well for the team, and areas in which the team needs to improve.
+As you have seen, we have managed to stay on track with our goals for this sprint. However, the team could definitely work on time management and evenly spread out the weekly workload evenly throughout the week. As you can see in the Burndown chart, most issues end up being completed towards the end of weekends and early into the following week. We believe that this is our biggest weakness right now and that a more evenly dispersed workload would help prevent coding fatigue and unnecessary stress.
 
 ## Conclusion
 ### Description
