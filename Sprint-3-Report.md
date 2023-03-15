@@ -17,7 +17,7 @@ __Steven:__ [insert]
 
 __Evan:__ [insert]
 
-__Lucas:__ As I had stated in my reflection, I have been struggling mentally. I was able to meet with my therapist again after an extended absence in 
+__Lucas:__ As I had stated in my reflection, I have been struggling. I was finally able to meet with my therapist again after an extended absence through February and I feel as though that is already helping me stay on track.
 
 __Steven:__ [Insert]
 
