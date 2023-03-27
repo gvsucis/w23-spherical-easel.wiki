@@ -4,7 +4,7 @@ Each team member should: Describe the features/components you planned to complet
 
 __Evan:__ [WRITE YOUR ANSWER HERE]
 
-__Lucas:__ [WRITE YOUR ANSWER HERE]
+__Lucas:__ I was originally assigned the task of refactoring the Settings.vue and adding the needed tool dictionaries.
 
 __Steven:__ [WRITE YOUR ANSWER HERE]
 
@@ -15,7 +15,7 @@ Each team member should: Reflect on the team's progress to date. Where are thing
 
 __Evan:__ [WRITE YOUR ANSWER HERE]
 
-__Lucas:__ [WRITE YOUR ANSWER HERE]
+__Lucas:__ This was by far the most difficult sprint. I ended up catching bronchitis, which escalated to pneumonia.
 
 __Steven:__ [WRITE YOUR ANSWER HERE]
 
@@ -26,7 +26,7 @@ Each team member should: Comment on any significant problems with technical prog
 
 __Evan:__ [WRITE YOUR ANSWER HERE]
 
-__Lucas:__ [WRITE YOUR ANSWER HERE]
+__Lucas:__ Admittedly, I was not very coherent for most of this sprint. I guess the most difficult is trying to regain a footing on where we are at. I feel like the meeting on the last day of the sprint really helped with that though.
 
 __Steven:__ [WRITE YOUR ANSWER HERE]
 
@@ -37,7 +37,7 @@ Each team member should: describe any changes to the backlog for the next sprint
 
 __Evan:__ [WRITE YOUR ANSWER HERE]
 
-__Lucas:__ [WRITE YOUR ANSWER HERE]
+__Lucas:__ We have a few edge cases and some final functionality to implement on the easel.vue. From there, we will start looking at the file hierarchy. 
 
 __Steven:__ [WRITE YOUR ANSWER HERE]
 
