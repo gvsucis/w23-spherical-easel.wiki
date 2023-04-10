@@ -47,6 +47,8 @@ Description
 
 Update your burn-down chart according to the progress made and new effort estimates that you can make after the most recent experiences.
 
+<img width="1071" alt="Screen Shot 2023-04-10 at 9 31 08 AM" src="https://user-images.githubusercontent.com/43017805/230910737-4f6a592c-33c6-4ba2-9562-2837cdecd7c5.png">
+
 # Teamwork Reflections
 Description
 
