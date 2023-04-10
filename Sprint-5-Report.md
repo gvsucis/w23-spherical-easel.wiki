@@ -7,7 +7,7 @@ __Evan__: [WRITE YOUR ANSWER HERE]
 
 __Lucas__: [WRITE YOUR ANSWER HERE]
 
-__Steven__: [WRITE YOUR ANSWER HERE]
+__Steven__: As a team we were tasked with completing the layout and completion of the settings tools page and also having the favorite tools pop up in the easel page. I was in charge of refactoring the tool groups and tools into dynamic dictionaries and also running testing for the tools that would be displayed. 
 
 # Progress Reflection
 Description
@@ -18,7 +18,7 @@ __Evan__: [WRITE YOUR ANSWER HERE]
 
 __Lucas__: [WRITE YOUR ANSWER HERE]
 
-__Steven__: [WRITE YOUR ANSWER HERE]
+__Steven__: I believe so far the progress has been going well in terms of completing what needs to be done. We did struggle on completing the favorite tools cards and also getting the icons to appear in the easel but so far I believe most of that has been wrapped up. 
 
 # Problems Encountered
 Description
@@ -29,7 +29,7 @@ __Evan__: [WRITE YOUR ANSWER HERE]
 
 __Lucas__: [WRITE YOUR ANSWER HERE]
 
-__Steven__: [WRITE YOUR ANSWER HERE]
+__Steven__: I struggled with Evan on a few things. Mainly how the tools are being called and created in the easel are different than the default tools which are already displayed and also how the favorite tools convert into shortcut icons. Because of this I believe we have little time to do any backend database enhancements which will more than likely be completed for the next capstone group next semester. 
 
 # Projected Progress
 Description
@@ -40,7 +40,7 @@ __Evan__: [WRITE YOUR ANSWER HERE]
 
 __Lucas__: [WRITE YOUR ANSWER HERE]
 
-__Steven__: [WRITE YOUR ANSWER HERE]
+__Steven__: We need to do a few things in terms of UI functionalities and also be able to refine and touch up some things but other than that, the watcher functions Lucas is working on appear to be the only things that are currently in development and being researched. 
 
 # Update of Burndown Chart
 Description
