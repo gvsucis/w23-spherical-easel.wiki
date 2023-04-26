@@ -110,6 +110,7 @@ My competency with web development and asynchronous programming definitely impro
 #### Evan
 
 #### Lucas
+As a group, things never felt as though they were ever truly even. There were times where I would struggle with something and would receive no help when I reached out. I'm also at fault of not providing that help when someone asked for it. I unfortunately feel like this led to a lot of resentment between us. Personally, and I notated this in my capstone intro survey, I knew that I struggle with not being in a rigid system especially if it I am working on something I am passionate about. I feel as though that negatively impacted our teamwork as I couldn't effectively communicate what I needed to be successful. Toward the end of the semester, however, it felt as though we started to finally understand how to work with one another and made some really great strides in progress.
 
 #### Steven
 
