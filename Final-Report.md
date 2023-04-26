@@ -9,27 +9,36 @@ And here is a link to the doc with info about it: https://docs.google.com/docume
 
 
 ## Abstract
-[3-500 words]
+The web application, Spherical Easel, models spherical geometry principles in a manner similar to platforms such as Desmos and GeoGebra, which focus on Euclidean geometry. Our task involved enhancing the functionality of the existing shortcut tools, a set of easily accessible tools within the application, which the previous CAPSTONE group had worked on. Our team worked on transforming the previous static implementation into a dynamic version that enables users to update their preferred tools via the Settings menu. To achieve this, our team implemented changes to the Settings page, using a template to generate child components containing a menu system that displayed the position of each tool. We also created a new field within the Firebase collection to store this information. Afterward, the application was updated to retrieve the stored information from Firebase, decode it, and convert it into a usable format that is then displayed on the screen for the user. In addition to implementing changes to the settings page, we were also responsible for refactoring the previous system which introduced tool shortcuts in the main view window. This required reworking a significant amount of pre-existing code to ensure compatibility with all possible tools the application allows users to access.
 
 
 ## Introduction
-[A description expanding on what you said in the abstract. Remember that a lot of readers will not continue reading if either your abstract or your introduction do not entice them to spend more time reading the rest of your report]
+The Spherical Easel web app is a personal project of Dr. Dickinson and Dr. Dulimarta's, and has been a senior project for many students during their time at Grand Valley over the last six years. Its interface is akin to other web-based graphing applications like Geogebra and Desmos. While the general premise and interface are similar, the actual function is quite different. The web app allows users to experiment with spherical geometry as opposed to the Euclidian geometry offered by the aforementioned apps.
+
+One of the main features that the previous CAPSTONE group had worked on was the implementation of shortcut tools. These tools would appear in the corners of the main editing window of the application. Our group's main task for the semester was to add to this functionality. We were tasked with allowing users to select which tools would be in the corners. If a user is logged in, then the application would pull from their settings to display the tools, and if the user was not logged in, then the application would pull from the previous list. By default, the previous implementation only allows for a small set of tools to be in the corners. This set of tools was statically defined in the code, and adding any other tool to the list would require a significant amount of overhead. 
+
+Along with changing this previous implementation to allow any tool to be selected, we also worked on reformating the way tools were organized in the application. As things stood, all tools were organized by group, so adding a new tool would require it to be defined within a specific group.  This system was redesigned so that all tools have a group parameter and are now stored in a one-dimensional dictionary, which allows for easier searching when finding specific tools users have set as their favorites.
+
 
 
 [This is where we start putting in main sections of the project]
-## section 1
+## Interfacing with Firebase
+[Loading and Saving to Firebase]
 
 
 
-## section 2
+## User Selection in Settings
+[Creating the interface in Settings]
 
 
 
-## section 3
+## Refactoring Shortcut Tools
+[What we had to change with the previous implementation (ShortcutIcons)]
 
 
 
-## section 4
+## Displaying Tools
+[How we set things up in Easel.vue (disabled tools, watch functions, etc)]
 
 
 
