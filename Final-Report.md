@@ -37,7 +37,18 @@ It’s important to note that none of the default tools are stored in the outgoi
 Loading this selection from Firebase involves splitting the string back into a 2D array of strings, and then pulling all tools that have a matching actionModeValue from the allToolsList master list into a userFavoriteTools list. This list is then again pulled into the displayedFavoriteTools list along with the defaultTools list which contains all the default tools that should be in the corners.
 
 ## User Selection in Settings
-[Creating the interface in Settings]
+To allow a user to create a selection of tools, we were tasked with adding a menu system that would allow users to declare their preferred tools. Through an iterative process, we created a menu, seen in Figure 3, that consists of five cards representing the variety of tools and where they could be placed.
+
+[IMAGE HERE]
+
+The four cards on the right side of the screen were hardcoded to the settings vue file in our first iteration. This was converted over to a component system to help with ease of reading and to compartmentalize the project structure.
+
+These four cards list sections of a two dimensional array of favorite tools objects.The cards themselves have two main functionalities. The first of those is the ability to add new items to the list. To add an item to the list, the user must first select a tool from the main tool list then click the “+” button on the corresponding card. Once done, that tool is copied into the selected list and is then disabled in the main tool list, making it so multiple copies of the same tool can’t be added. The “+” will become disabled if the user already has the maximum number of tools, defined by the sponsors as six tools per corner. The second ability is to remove tools, activated by clicking the “-” button. This functionality works similarly to the add tools in data manipulation. Of note, the “-” button becomes disabled if the user has no preferred tools to remove.
+
+We were also tasked with creating a list of default tools to appear in a given corner. This is defined in the settings file. Any tools defined there will appear as grayed-out options within the menu system, as seen in Figure 4. These are left as disabled as to prevent moving them.
+
+[IMAGE HERE]
+
 
 
 
