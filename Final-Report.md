@@ -26,7 +26,8 @@ Along with changing this previous implementation to allow any tool to be selecte
 As none of the group members had any experience with web development going into the project, none of us had used Firebase. Firebase is a cloud-based platform provided by Google that offers various backend services, like database storage, authentication, and hosting, to help developers create and manage web and mobile apps. After receiving a short demonstration and explanation of how Firebase works and interfaces with the app from Dr. Dickinson and Dr. Dulimarta, we knew that we would start the favorite tools feature’s implementation by learning how to save user settings to Firebase, and how to pull those settings from firebase. 
 
 This meant that we would need some way to uniquely identify each tool and to structure those tools in Firebase in such a way that their corner location would be preserved. To do this we would save the selection as a string, and parse the string into a 2D array when pulling from Firebase. Each tool has a unique actionModeValue parameter; this value would be used to represent the user's selection in the string. Each value in the string is separated by a ‘, ’ comma and a space, and each corner is separated by a ‘\n’ newline character. While there are many ways to tackle this task, this was the most apparent way of going about things given each of our previous experiences. As seen in Figure 1, the favoriteTools field was added to each document in the users collection, and the user’s selection can be seen within the field. 
-<img width="468" alt="image" src="https://user-images.githubusercontent.com/43017805/234721617-143f81f4-8b12-4034-8ece-34b097f7bd93.png">
+
+<img width="1265" alt="Screen Shot 2023-04-26 at 6 51 24 PM" src="https://user-images.githubusercontent.com/43017805/234721931-c8464c6a-e774-4cb4-b6a8-da6329b115bb.png">
 
 _Figure 1._
 
@@ -51,7 +52,7 @@ Loading this selection from Firebase involves splitting the string back into a 2
 
 ## Repository Organization and Management
 
-Our Github repository was created as a fork of the original repository that holds the code for Spherical Easel. After a forked repo was created, we broke out tasks into their own branch, depending on where it was involved. Examples included back end development work placed in Favorites-Backend branch and restructuring and redesigning the menu system within Settings-Refactor. As components were completed, they were then merged into our testing branch. This was used to ensure no merge conflicts or testing issues arose before adding it to the main branch. Once everything was all clear, we merged testing in to our main branch. After that point, we then created a pull request to rebase the original repo with our changes. 
+Our GitHub repository was created as a fork of the original repository that holds the code for Spherical Easel. After a forked repo was created, we broke out tasks into their own branch, depending on where it was involved. Examples included back-end development work placed in Favorites-Backend branch and restructuring and redesigning the menu system within Settings-Refactor. As components were completed, they were then merged into our testing branch. This was used to ensure no merge conflicts or testing issues arose before adding it to the main branch. Once everything was clear, we merged testing into our main branch. After that point, we then created a pull request to rebase the original repo with our changes. 
 
 
 
@@ -60,17 +61,17 @@ Our Github repository was created as a fork of the original repository that hold
 Given that none of the three of us have experience with web development, there were a lot of new technologies that we had to take the time to learn. These technologies included the languages used, the libraries required, the framework that's been implemented, and learning the established codebase.
 
 #### Typscript
-Typescript, while heavily based on Javascript, implements class and object structures unlike JS. Luckily, some of the experienced with Object-Oriented development throughout our time at GVSU allowed us to quickly and effectively pick up the language.
+Typescript, while heavily based on Javascript, implements class and object structures, unlike JS. Luckily, some of the experience with Object-Oriented development throughout our time at GVSU allowed us to quickly and effectively pick up the language.
 
 #### Vue.js
-Similar to React, Vue.js is a library of front end features that allow the user to quickly and effectively implement complex functionality without having to build it from the ground up. None of us having experience with web development made this topic a bit more difficult to understand as none of us were really aware of what the web app development process entailed.
+Similar to React, Vue.js is a library of front-end features that allow the user to quickly and effectively implement complex functionality without having to build it from the ground up. None of us having experience with web development made this topic a bit more difficult to understand as none of us were really aware of what the web app development process entailed.
 
 
 #### Vuetify
-Vuetify is a framework that encapsulates Vue.js, meaning that one must understand Vue to have a chance of understanding Vuetify. The framework also builds upon the already verbose standard tool set of Vue, allowing for even more control over the front end design than other platforms natively support.
+Vuetify is a framework that encapsulates Vue.js, meaning that one must understand Vue to have a chance of understanding Vuetify. The framework also builds upon the already verbose standard toolset of Vue, allowing for even more control over the front-end design than other platforms natively support.
 
 #### The Codebase
-This project as a whole has been worked on by several different capstone groups over the better part of a decade. To be able effectively develop in an already established environment, it is important to understand what the code relating to your changes does. This is akin to a group working on a paper where one member may get away with writing their portion without really looking at the rest of the paper, but it becomes less cohesive with the rest of the work.
+This project as a whole has been worked on by several different capstone groups over the better part of a decade. To be able to effectively develop in an already established environment, it is important to understand what the code relating to your changes does. This is akin to a group working on a paper where one member may get away with writing their portion without really looking at the rest of the paper, but it becomes less cohesive with the rest of the work.
 
 
 ## Areas of Technical Growth
@@ -80,7 +81,7 @@ This project as a whole has been worked on by several different capstone groups 
 
 
 #### Lucas
-My competency with web development and asynchronous programming definitely improved thanks to the work completed. I went into this project with absolutely no experience with web development, but now feel proficient enough to build my own web apps outside of this project. Although it was also difficult at times, this project really helped with my teamwork capabilities. Given that I also knew that the work I did here would be viewed by future developers, this really honed my skill of making long lasting code along with sharpening my ability to question if the code I implemented will be useful down the line.
+My competency with web development and asynchronous programming definitely improved thanks to the work completed. I went into this project with absolutely no experience with web development, but now feel proficient enough to build my own web apps outside of this project. Although it was also difficult at times, this project really helped with my teamwork capabilities. Given that I also knew that the work I did here would be viewed by future developers, this really honed my skill of making long-lasting code along with sharpening my ability to question if the code I implemented will be useful down the line.
 
 
 #### Steven
