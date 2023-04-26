@@ -23,9 +23,16 @@ Along with changing this previous implementation to allow any tool to be selecte
 
 [This is where we start putting in main sections of the project]
 ## Interfacing with Firebase
-[Loading and Saving to Firebase]
+As none of the group members had any experience with web development going into the project, none of us had used Firebase. Firebase is a cloud-based platform provided by Google that offers various backend services, like database storage, authentication, and hosting, to help developers create and manage web and mobile apps. After receiving a short demonstration and explanation of how Firebase works and interfaces with the app from Dr. Dickinson and Dr. Dulimarta, we knew that we would start the favorite tools feature’s implementation by learning how to save user settings to Firebase, and how to pull those settings from firebase. 
 
+This meant that we would need some way to uniquely identify each tool and to structure those tools in Firebase in such a way that their corner location would be preserved. To do this we would save the selection as a string, and parse the string into a 2D array when pulling from Firebase. Each tool has a unique actionModeValue parameter; this value would be used to represent the user's selection in the string. Each value in the string is separated by a ‘, ’ comma and a space, and each corner is separated by a ‘\n’ newline character. While there are many ways to tackle this task, this was the most apparent way of going about things given each of our previous experiences. As seen in Figure 1, the favoriteTools field was added to each document in the users collection, and the user’s selection can be seen within the field. 
+<img width="468" alt="image" src="https://user-images.githubusercontent.com/43017805/234721617-143f81f4-8b12-4034-8ece-34b097f7bd93.png">
 
+_Figure 1._
+
+It’s important to note that none of the default tools are stored in the outgoing favoriteTools string. This is to prevent any issues with duplicate tools being shown in the settings and easel windows. Instead, the list of default tools and the user’s favorite tools are combined into a larger displayedFavoriteTools list which is the actual list being shown to the user in both the settings and easel windows. This means that any manipulation to the corners that the user can see is instead being done directly to the userFavoriteTools list, which is then the list that is converted into a string and saved to the Firestore database.
+
+Loading this selection from Firebase involves splitting the string back into a 2D array of strings, and then pulling all tools that have a matching actionModeValue from the allToolsList master list into a userFavoriteTools list. This list is then again pulled into the displayedFavoriteTools list along with the defaultTools list which contains all the default tools that should be in the corners.
 
 ## User Selection in Settings
 [Creating the interface in Settings]
