@@ -39,7 +39,9 @@ Loading this selection from Firebase involves splitting the string back into a 2
 ## User Selection in Settings
 To allow a user to create a selection of tools, we were tasked with adding a menu system that would allow users to declare their preferred tools. Through an iterative process, we created a menu, seen in Figure 3, that consists of five cards representing the variety of tools and where they could be placed.
 
-[IMAGE HERE]
+<img width="1265" alt="Settings Menu Structure" src="https://user-images.githubusercontent.com/27104316/234747122-ce198c8e-fb0d-4db8-aca4-a60da3d14c52.png">
+
+_Figure 3: Settings Menu System Structure_
 
 The four cards on the right side of the screen were hard-coded to the settings.vue file in our first iteration. This was converted over to a component system to help with ease of reading and to compartmentalize the project structure.
 
@@ -47,7 +49,10 @@ These four cards list sections of a two-dimensional array of favorite tools obje
 
 We were also tasked with creating a list of default tools to appear in a given corner. This is defined in the settings file. Any tools defined there will appear as grayed-out options within the menu system, as seen in Figure 4. These are left as disabled as to prevent moving them.
 
-[IMAGE HERE]
+
+<img width="890" alt="Individual Card Structure" src="https://user-images.githubusercontent.com/27104316/234746889-cac40170-03b8-4a0b-aa77-47119ab2dbb0.png">
+
+_Figure 4: Individual Card Structure_
 
 ## Refactoring Shortcut Tools
 As mentioned prior, the core ideas behind the feature we were responsible for implementing had already been implemented by the previous CAPSTONE team. However, the previous system had been implemented statically. This meant that all tool behavior had been statically defined in the code for a set of specific tools, and wasn’t referencing any of the previous declarations of tools. For example, the point tool was one of the statically defined tools. Whenever the point tool was used it was not referencing where the tool had originally been defined (in toolgroups.ts). Instead, it was referenced in Easel.vue where a static definition of the tool had been created. 
