@@ -20,7 +20,7 @@ This meant that we would need some way to uniquely identify each tool and to str
 
 <img width="1265" alt="Screen Shot 2023-04-26 at 6 51 24 PM" src="https://user-images.githubusercontent.com/43017805/234721931-c8464c6a-e774-4cb4-b6a8-da6329b115bb.png">
 
-_Figure 2: Firestore Databse Structure_
+_Figure 2: Firestore Database Structure_
 
 It’s important to note that none of the default tools are stored in the outgoing favoriteTools string. This is to prevent any issues with duplicate tools being shown in the settings and easel windows. Instead, the list of default tools and the user’s favorite tools are combined into a larger displayedFavoriteTools list which is the actual list being shown to the user in both the settings and easel windows. This means that any manipulation to the corners that the user can see is instead being done directly to the userFavoriteTools list, which is then the list that is converted into a string and saved to the Firestore database.
 
@@ -82,7 +82,7 @@ Our GitHub repository was created as a fork of the original repository that hold
 
 Given that none of the three of us have experience with web development, there were a lot of new technologies that we had to take the time to learn. These technologies included the languages used, the libraries required, the framework that's been implemented, and learning the established codebase.
 
-#### Typscript
+#### Typescript
 Typescript, while heavily based on Javascript, implements class and object structures, unlike JS. Luckily, some of the experience with Object-Oriented development throughout our time at GVSU allowed us to quickly and effectively pick up the language.
 
 #### Vue.js
@@ -151,7 +151,7 @@ I experimented a lot throughout the semester to try and find what worked with ou
 As a group, things never felt as though they were ever truly even for me. There were times when I would struggle with something and would receive no help when I reached out. I'm also at fault for not providing that help when someone asked for it. I, unfortunately, feel like this led to a lot of resentment between us. Personally, and I notated this in my capstone intro survey, I know that I struggle with not being in a rigid system especially if I am working on something I am not really passionate about. I feel as though that negatively impacted our teamwork as I couldn't effectively communicate what I needed to be successful nor could I find a driving force to complete the work at times. Toward the end of the semester, however, it felt as though we started to finally understand how to work with one another and made some really great strides in progress.
 
 #### Steven
-I have concluded after completing tasks for this project that working with web development is not for me. It is a hard subject to learn in terms of coding and how things work. I felt at times that my teammates were a little more knowledgeable than I was in terms of technical knowledge and overall concepts about the project and at times I felt left in those discussions with the project owners. I also think that because I struggled with simple errors and bugs with the programming that my teammates had sometimes thought I could not complete the tasks or was just stalling when I genuinely had no idea how to do something. Because of that some team members had to complete more than they anticipated which has made me very uneasy since it was clearly my fault they are having to do more. Time management was also a big issue for me because of workload in other classes. Because it is my last year of school, I struggled immensely with wanting to just be done with school and move on with life. Issues also arose during the project which I felt impacted my performance. Class work and project work were conflicting a lot which caused me to miss some meetings and get things completed. 
+I have concluded after completing tasks for this project that working with web development is not for me. It is a hard subject to learn in terms of coding and how things work. I felt at times that my teammates were a little more knowledgeable than I was in terms of technical knowledge and overall concepts about the project and at times I felt left in those discussions with the project owners. I also think that because I struggled with simple errors and bugs with the programming that my teammates had sometimes thought I could not complete the tasks or was just stalling when I genuinely had no idea how to do something. Because of that some team members had to complete more than they anticipated which has made me very uneasy since it was clearly my fault they are having to do more. Time management was also a big issue for me because of workload in other classes. Because it is my last year of school, I struggled immensely with wanting to just be done with school and move on with life. Issues also arose during the project which I felt impacted my performance. Classwork and project work were conflicting a lot which caused me to miss some meetings and get things completed. 
 
 
 ## Conclusion
