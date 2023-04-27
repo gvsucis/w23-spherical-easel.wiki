@@ -108,7 +108,7 @@ This project as a whole has been worked on by several different capstone groups 
 ## Areas of Technical Growth
 
 #### Evan
-[Work here]
+I believe that I learned a significant about web development, group management, and communication. Going into the project, I had absolutely no experience with web development in any way whatsoever. I signed up for the project because I enjoyed math, had Dr. Dickinson for some classes in the past, and was interested in learning more about web development. While the tasks we worked on didn’t have much to do with mathematics, I did get to work with Dr. Dickinson on some problems and learned a tremendous amount about web development. It was also interesting working on an already existing code base. It took a long time to start to understand how and why things were set up the way they were since it was hard to distinguish between if something was written a specific way out of preference or out of necessity because of how web-based development works. This dilemma is a keystone in software development; Not understanding how something works, and then figuring out how it does work is what software developers are paid to do, so I’m glad I was able to get some hands-on real-world experience before graduating. I also learned a significant amount about group management and communication. If a group has no direction, then nothing will get done. I worked on communicating deadlines and organizing multiple weekly meetings, along with sending many reminders and managing individual's tasks in ZenHub. I would also lead meetings within the group and would cover what work had been completed with Dr. Dickinson and Dr. Dulimarta during our weekly Monday morning meetings.
 
 
 #### Lucas
