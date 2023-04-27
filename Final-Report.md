@@ -41,9 +41,9 @@ To allow a user to create a selection of tools, we were tasked with adding a men
 
 [IMAGE HERE]
 
-The four cards on the right side of the screen were hardcoded to the settings vue file in our first iteration. This was converted over to a component system to help with ease of reading and to compartmentalize the project structure.
+The four cards on the right side of the screen were hard-coded to the settings.vue file in our first iteration. This was converted over to a component system to help with ease of reading and to compartmentalize the project structure.
 
-These four cards list sections of a two dimensional array of favorite tools objects.The cards themselves have two main functionalities. The first of those is the ability to add new items to the list. To add an item to the list, the user must first select a tool from the main tool list then click the “+” button on the corresponding card. Once done, that tool is copied into the selected list and is then disabled in the main tool list, making it so multiple copies of the same tool can’t be added. The “+” will become disabled if the user already has the maximum number of tools, defined by the sponsors as six tools per corner. The second ability is to remove tools, activated by clicking the “-” button. This functionality works similarly to the add tools in data manipulation. Of note, the “-” button becomes disabled if the user has no preferred tools to remove.
+These four cards list sections of a two-dimensional array of favorite tools objects. The cards themselves have two main functionalities. The first of those is the ability to add new items to the list. To add an item to the list, the user must first select a tool from the main tool list and then click the “+” button on the corresponding card. Once done, that tool is copied into the selected list and is then disabled in the main tool list, making it so multiple copies of the same tool can’t be added. The “+” will become disabled if the user already has the maximum number of tools, defined by the sponsors as six tools per corner. The second ability is to remove tools, activated by clicking the “-” button. This functionality works similarly to the add tools in data manipulation. Of note, the “-” button becomes disabled if the user has no preferred tools to remove.
 
 We were also tasked with creating a list of default tools to appear in a given corner. This is defined in the settings file. Any tools defined there will appear as grayed-out options within the menu system, as seen in Figure 4. These are left as disabled as to prevent moving them.
 
@@ -53,7 +53,26 @@ We were also tasked with creating a list of default tools to appear in a given c
 
 
 ## Refactoring Shortcut Tools
-[What we had to change with the previous implementation (ShortcutIcons)]
+As mentioned prior, the core ideas behind the feature we were responsible for implementing had already been implemented by the previous CAPSTONE team. However, the previous system had been implemented statically. This meant that all tool behavior had been statically defined in the code for a set of specific tools, and wasn’t referencing any of the previous declarations of tools. For example, the point tool was one of the statically defined tools. Whenever the point tool was used it was not referencing where the tool had originally been defined (in toolgroups.ts). Instead, it was referenced in Easel.vue where a static definition of the tool had been created. 
+
+<img width="490" alt="tooldictionary_example" src="https://user-images.githubusercontent.com/43017805/234729684-bbd866da-eecd-4547-874e-ea6221b07d33.png">
+
+_Figure 4: The declaration of the Point tool in toolgroups.ts_
+
+Before continuing, it’s important to give a little overview of how exactly tools in the web app work. All tools in the app are defined in the tooldictionary.ts file (previously they were stored in toolgroups.ts) where each key is the tool’s action mode and the value is a javascript object of type ToolButtoon which contains all the tool’s parameters. Each tool has an ActionMode parameter (actionModeValue) that is used to set the system’s currently active tool. This is done by calling a setActionMode function with the tool’s actionModeValue passed into the function. 
+
+Since the tools shortcut feature had to store tools that didn’t have an ActionMode (undo, redo, and reset), the feature had to work with both the ActionMode system and with this second system which would directly manipulate the current easel as the undo, redo, and reset actions were not defined as tools and therefore did not have associated ActionMode values. This second system would instead call functions that were defined in Easel.vue and would directly change the state of the board.
+
+With all this in consideration, the new favorite tools feature would have to be able to dynamically build a list of tools from the user’s selection in the setting page. This meant that the three tools that did not have definitions in the toolgroups.ts file would need to be defined there. This would allow us to reference these three tools in the settings page. It also meant that the tools that did have definitions in the toolgroups.ts file would have to reference those definitions instead of the static ones defined in Easel.vue. 
+
+After consulting Dr. Dickinson and Dr. Dulimarta, we determined that the best course of action would be to refactor this pre-existing system so that it would work with the new feature instead of rebuilding a new system from the ground up. 
+
+We started by altering the ToolButton type to allow for some of the required variables from the ShortcutIcon (the previous vue component & type used for displaying shortcut tools) as optional parameters. We then converted the three tools that were not defined in toolgroups.ts into ToolButton types and saved them in toolgroups.ts. The functions that defined the tool functionality in Easel.vue were then moved into toolgroups.ts as _clickfunc_’s. 
+
+We then altered the ShortcutIcon vue component so that it would change the system’s ActionMode if the button didn’t have a clickfunc. References to these tools in toolgroups.ts were then put in place of the static definitions in Easel.vue, and the system was then able to function with any tool that had been defined in toolgroups.ts. There were also a number of other small bugs/fixes that were worked on during development, like adding English definitions for the three tools in the localization file and making sure that the code referencing each tool’s icon in ShortcutIcon.vue was properly calling the correct icon.
+
+
+
 
 
 
