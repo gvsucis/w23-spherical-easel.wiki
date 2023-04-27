@@ -1,13 +1,3 @@
-This is a note for everyone. Every header (any line starting with #) should contain at least a paragraph below it. Feel free to include as many images as you want. They use them pretty liberally in the first part of the example final report. 
-
-They also label each image as a 'Figure' so make sure you label your pics and then address them in your text.
-
-Speaking of which, here is a link to the demo: https://drive.google.com/file/d/14i6CgO6UxIL-r-1QNjpckFqNeZGUk3kR/view
-
-And here is a link to the doc with info about it: https://docs.google.com/document/d/1SUiAgPQN87kphjDy2lE2T-mK9vZ00aBmXnk-YtBng1w/edit#heading=h.z337ya
-
-
-
 ## Abstract
 The web application, Spherical Easel, models spherical geometry principles in a manner similar to platforms such as Desmos and GeoGebra, which focus on Euclidean geometry. Our task involved enhancing the functionality of the existing shortcut tools, a set of easily accessible tools within the application, which the previous CAPSTONE group had worked on. Our team worked on transforming the previous static implementation into a dynamic version that enables users to update their preferred tools via the Settings menu. To achieve this, our team implemented changes to the Settings page, using a template to generate child components containing a menu system that displayed the position of each tool. We also created a new field within the Firebase collection to store this information. Afterward, the application was updated to retrieve the stored information from Firebase, decode it, and convert it into a usable format that is then displayed on the screen for the user. In addition to implementing changes to the settings page, we were also responsible for refactoring the previous system which introduced tool shortcuts in the main view window. This required reworking a significant amount of pre-existing code to ensure compatibility with all possible tools the application allows users to access.
 
