@@ -54,7 +54,7 @@ As mentioned prior, the core ideas behind the feature we were responsible for im
 
 <img width="980" alt="tooldictionary_example" src="https://user-images.githubusercontent.com/43017805/234729684-bbd866da-eecd-4547-874e-ea6221b07d33.png">
 
-_Figure 4: The declaration of the Point tool in toolgroups.ts_
+_Figure 5: The declaration of the Point tool in toolgroups.ts_
 
 Before continuing, it’s important to give a little overview of how exactly tools in the web app work. All tools in the app are defined in the tooldictionary.ts file (previously they were stored in toolgroups.ts) where each key is the tool’s action mode and the value is a javascript object of type ToolButtoon which contains all the tool’s parameters. Each tool has an ActionMode parameter (actionModeValue) that is used to set the system’s currently active tool. This is done by calling a setActionMode function with the tool’s actionModeValue passed into the function. 
 
