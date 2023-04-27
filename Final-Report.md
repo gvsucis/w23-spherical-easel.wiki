@@ -55,7 +55,7 @@ We were also tasked with creating a list of default tools to appear in a given c
 ## Refactoring Shortcut Tools
 As mentioned prior, the core ideas behind the feature we were responsible for implementing had already been implemented by the previous CAPSTONE team. However, the previous system had been implemented statically. This meant that all tool behavior had been statically defined in the code for a set of specific tools, and wasn’t referencing any of the previous declarations of tools. For example, the point tool was one of the statically defined tools. Whenever the point tool was used it was not referencing where the tool had originally been defined (in toolgroups.ts). Instead, it was referenced in Easel.vue where a static definition of the tool had been created. 
 
-<img width="490" alt="tooldictionary_example" src="https://user-images.githubusercontent.com/43017805/234729684-bbd866da-eecd-4547-874e-ea6221b07d33.png">
+<img width="980" alt="tooldictionary_example" src="https://user-images.githubusercontent.com/43017805/234729684-bbd866da-eecd-4547-874e-ea6221b07d33.png">
 
 _Figure 4: The declaration of the Point tool in toolgroups.ts_
 
