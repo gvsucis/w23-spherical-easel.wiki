@@ -132,9 +132,14 @@ As a group, things never felt as though they were ever truly even for me. There 
 
 
 ## Conclusion
+In conclusion, our team has made progress in enhancing the Spherical Easel web application by adding new functionality and improving existing features, thereby making it a more powerful and versatile tool for users to explore spherical geometry.
+One of our key achievements was transforming the previous static implementation of shortcut tools into a dynamic version, allowing users to update their preferred tools via the Settings menu. To accomplish this, we made critical modifications to the Settings page by creating a menu system that facilitated tool selection and allowed users to customize their experience. This dynamic system was designed to cater to different users' preferences and enable seamless interaction with various tools within the application.
 
-#### Challenges
+In order to store user preferences, we created a new field within the Firebase collection to store information about the user's selected tools and implemented a system to retrieve, decode, and convert this data into a usable format displayed on the screen for the user. By leveraging Firebase's capabilities, we ensured that user preferences were consistently saved and retrieved, providing a personalized experience for each user.
+Moreover, we refactored the pre-existing system for introducing tool shortcuts in the main view window. This required reorganizing the tool storage by redesigning the way tools were organized in the application, transitioning from a group-based organization to a one-dimensional dictionary with a group parameter. This new approach facilitated easier searching for specific tools that users set as their favorites. We also modified how the tools were displayed in both the Easel and Settings views, ensuring compatibility with all possible tools in the application and creating a seamless user experience.
 
-#### Future Work
+Throughout the project, our team members successfully learned and adapted to new technologies and development practices, such as interfacing with Firebase for backend services and effectively organizing our GitHub repository for efficient collaboration. We followed a structured approach to project management, dividing tasks into branches to ensure compatibility and avoid conflicts.
+Our contributions to the Spherical Easel web application have made it more user-friendly, customizable, and versatile, enhancing its value as a tool for spherical geometry education and exploration. As a result, users can now tailor their experience to their specific needs and preferences, making the application more accessible and engaging.
 
+Looking forward, our work on the Spherical Easel web application has continued the process of laying the foundation for future enhancements and expansion. By embracing an iterative development process and continuously refining features based on user feedback, the application can continue to evolve and grow, further solidifying its position as a valuable tool in education.
 
