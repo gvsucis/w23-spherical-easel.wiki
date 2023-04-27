@@ -49,9 +49,6 @@ We were also tasked with creating a list of default tools to appear in a given c
 
 [IMAGE HERE]
 
-
-
-
 ## Refactoring Shortcut Tools
 As mentioned prior, the core ideas behind the feature we were responsible for implementing had already been implemented by the previous CAPSTONE team. However, the previous system had been implemented statically. This meant that all tool behavior had been statically defined in the code for a set of specific tools, and wasn’t referencing any of the previous declarations of tools. For example, the point tool was one of the statically defined tools. Whenever the point tool was used it was not referencing where the tool had originally been defined (in toolgroups.ts). Instead, it was referenced in Easel.vue where a static definition of the tool had been created. 
 
@@ -71,15 +68,14 @@ We started by altering the ToolButton type to allow for some of the required var
 
 We then altered the ShortcutIcon vue component so that it would change the system’s ActionMode if the button didn’t have a clickfunc. References to these tools in toolgroups.ts were then put in place of the static definitions in Easel.vue, and the system was then able to function with any tool that had been defined in toolgroups.ts. There were also a number of other small bugs/fixes that were worked on during development, like adding English definitions for the three tools in the localization file and making sure that the code referencing each tool’s icon in ShortcutIcon.vue was properly calling the correct icon.
 
-
-
-
-
-
 ## Displaying Tools
-[How we set things up in Easel.vue (disabled tools, watch functions, etc)]
+The process of displaying the user’s favorite tools is relatively similar between the settings page and the main editing window. Both Easel.vue and Settings.vue have four main lists: userFavoriteTools, defaultToolNames, displayedFavoriteTools, and allToolsList. 
 
+When the page first loads, we build an allToolsList of FavoriteTool type that contains all tools in the toolDictionary. In Easel, we do this so that we can store references to these tools in the displayedFavoriteTools list and update tools in allToolsList whenever the state of a tool changes (e.x: One tool becomes available to use only after you have used another tool) so that those changes appear in the displayedFavoriteTools list. In Settings, we do this because it makes it easier to just pull already existing FavoriteTool objects into userFavoriteTools and defaultTools.
 
+When we pull the user’s favorite tools from the Firestore database, we store the string in a favoriteTools string variable. When this variable is updated, we rebuild the userFavoriteTools list by parsing the string into a 2D array and saving all matching tools in allToolsList to their corresponding index in userFavoriteTools. We then rebuild displayedFavoriteTools to include the default tools from defaultToolNames (in a similar way to how we create userFavoriteTools) as well as the tools in userFavoriteTools.
+
+While creating references to allToolsList inside displayedFavoriteTools is desirable in Easel.vue, it is not in settings since allToolsList is used as the master list that users can select tools from and save to displayedToolsList. Tools in settings have a disabled property that prevents users from moving them from one list to another, and thus this would create an issue where users would not be able to move a tool from the master list into a corner because it is already in that corner, but we still want to be able to take that tool out of the corner. 
 
 ## Repository Organization and Management
 
