@@ -107,12 +107,39 @@ My competency with web development and asynchronous programming definitely impro
 
 
 #### Steven
-[Work here]
+Going into this project, I had no clue about how to work with web development or the languages for it. From learning about JavaScript, and all the other languages that come with web development, I believe this alone has made me a better programmer. Also, working with a project that had already been created and running while adding features to it has also widened my knowledge in terms of collaborative skills and planning. My knowledge and competency in graphical user interface development had also been improved substantially. I had never worked with a library to improve the functionality of a website before so being able to use Vuetify and VueJS in a project has made my growth as a programmer much better.
 
 
 
 ## Software Engineering Code of Ethics and Professional Practice
-[Work here]
+Principle 1: PUBLIC
+
+_1.01 Accept Full Responsibility for their own work._
+
+We recognized the contributions of each team member for every sprint, mainly by tracking their commits on GitHub.
+
+Principle 3: PRODUCT
+
+_3.02 Ensure proper and achievable goals and objectives for any project on which they work or propose._
+
+Using ZenHub our team was able to assign objectives and goals as a team at the beginning of every sprint. We also met together as a team twice a week and once a week with the client to ensure the goals and objectives we assigned to each other were achievable and manageable. 
+
+_3.08 Ensure that specifications for software on which they work have been well documented, satisfy the users' requirements and have the appropriate approvals._
+
+During our time working together on this project, we were able to coordinate directly with the client and be able to satisfy certain requirements with their approval. All work for the project had been documented and logged with ZenHub and was shown beforehand with the client to ensure a safe and satisfactory running application.
+
+Principle 7: COLLEAGUES
+
+_7.04 Review the work of others in an objective, candid, and properly-documented way._
+
+All of the work we carried out in dealing with functionality and refactoring was reviewed by all team members. Five peer evaluations were also completed for each team member reviewing the progress and or completion of the work we individually had done
+
+Principle 8: SELF
+
+_8.06 Improve their knowledge of this Code, its interpretation, and its application to their work._
+
+All members of the group took the time to interact and evaluate the code of the project before having the chance to work directly with it. Our first week was dedicated to understanding the code in a broader sense in terms of how it worked and why it functioned the way it did. All of the team members learned the languages and types of libraries to understand the project in a wider viewing angle.
+
 
 
 
@@ -124,6 +151,7 @@ I experimented a lot throughout the semester to try and find what worked with ou
 As a group, things never felt as though they were ever truly even for me. There were times when I would struggle with something and would receive no help when I reached out. I'm also at fault for not providing that help when someone asked for it. I, unfortunately, feel like this led to a lot of resentment between us. Personally, and I notated this in my capstone intro survey, I know that I struggle with not being in a rigid system especially if I am working on something I am not really passionate about. I feel as though that negatively impacted our teamwork as I couldn't effectively communicate what I needed to be successful nor could I find a driving force to complete the work at times. Toward the end of the semester, however, it felt as though we started to finally understand how to work with one another and made some really great strides in progress.
 
 #### Steven
+I have concluded after completing tasks for this project that working with web development is not for me. It is a hard subject to learn in terms of coding and how things work. I felt at times that my teammates were a little more knowledgeable than I was in terms of technical knowledge and overall concepts about the project and at times I felt left in those discussions with the project owners. I also think that because I struggled with simple errors and bugs with the programming that my teammates had sometimes thought I could not complete the tasks or was just stalling when I genuinely had no idea how to do something. Because of that some team members had to complete more than they anticipated which has made me very uneasy since it was clearly my fault they are having to do more. Time management was also a big issue for me because of workload in other classes. Because it is my last year of school, I struggled immensely with wanting to just be done with school and move on with life. Issues also arose during the project which I felt impacted my performance. Class work and project work were conflicting a lot which caused me to miss some meetings and get things completed. 
 
 
 ## Conclusion
